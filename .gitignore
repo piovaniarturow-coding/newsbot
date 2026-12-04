@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+posted_ids.json
+posted_ids.json.tmp
+state/
